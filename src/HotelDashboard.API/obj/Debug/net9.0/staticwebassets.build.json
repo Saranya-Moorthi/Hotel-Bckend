@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "emmDjwQY0TSQDpf1UeY/rWnfuZEynM+djicpe1tt8jY=",
+  "Source": "HotelDashboard.API",
+  "BasePath": "_content/HotelDashboard.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

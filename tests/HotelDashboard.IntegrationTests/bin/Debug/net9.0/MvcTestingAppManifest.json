@@ -1,0 +1,7 @@
+{
+  "HotelDashboard.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend\\src\\HotelDashboard.API",
+  "HotelDashboard.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend\\src\\HotelDashboard.Application",
+  "HotelDashboard.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend\\src\\HotelDashboard.Domain",
+  "HotelDashboard.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend\\src\\HotelDashboard.Infrastructure",
+  "HotelDashboard.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend\\src\\HotelDashboard.Shared"
+}

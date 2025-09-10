@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ooo0Fc9tab4=",
+  "success": true,
+  "projectFilePath": "D:\\backend\\src\\HotelDashboard.Domain\\HotelDashboard.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SARANYA M\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

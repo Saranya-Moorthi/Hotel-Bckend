@@ -1,0 +1,12 @@
+D:\backend\src\HotelDashboard.Domain\bin\Debug\net9.0\HotelDashboard.Domain.deps.json
+D:\backend\src\HotelDashboard.Domain\bin\Debug\net9.0\HotelDashboard.Domain.dll
+D:\backend\src\HotelDashboard.Domain\bin\Debug\net9.0\HotelDashboard.Domain.pdb
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.csproj.AssemblyReference.cache
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.AssemblyInfoInputs.cache
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.AssemblyInfo.cs
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.csproj.CoreCompileInputs.cache
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.dll
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\refint\HotelDashboard.Domain.dll
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\HotelDashboard.Domain.pdb
+D:\backend\src\HotelDashboard.Domain\obj\Debug\net9.0\ref\HotelDashboard.Domain.dll

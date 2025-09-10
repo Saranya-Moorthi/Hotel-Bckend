@@ -1,0 +1,17 @@
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Application.deps.json
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Application.dll
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Application.pdb
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Domain.dll
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Shared.dll
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Domain.pdb
+D:\backend\src\HotelDashboard.Application\bin\Debug\net9.0\HotelDashboard.Shared.pdb
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.csproj.AssemblyReference.cache
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.AssemblyInfoInputs.cache
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.AssemblyInfo.cs
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.csproj.CoreCompileInputs.cache
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDas.B50C86F1.Up2Date
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.dll
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\refint\HotelDashboard.Application.dll
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\HotelDashboard.Application.pdb
+D:\backend\src\HotelDashboard.Application\obj\Debug\net9.0\ref\HotelDashboard.Application.dll
